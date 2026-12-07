@@ -1,4 +1,4 @@
-# 🐆 E-Commerce Indumentaria Nike
+# E-Commerce Indumentaria Nike
 
 Tienda online desarrollada para la visualización, búsqueda y compra de indumentaria y calzado deportivo **Nike**. Permite a los usuarios explorar el catálogo por categorías , gestionar su carrito de compras y finalizar pedidos, mientras los administradores gestionan productos, stock y órdenes.
 
